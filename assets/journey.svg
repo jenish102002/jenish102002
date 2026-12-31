@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
+<rect width="1200" height="360" rx="18" fill="#f4f1ea"/>
+<text x="40" y="50" text-anchor="start" font-size="28" font-weight="700" fill="#0b2530">Education and experience</text>
+<path d="M60 195h1080" stroke="#0f4c5c" stroke-width="5"/>
+<g fill="#0f4c5c"><circle cx="140" cy="195" r="14"/><circle cx="600" cy="195" r="14"/></g>
+<g fill="#ff6f3c"><circle cx="370" cy="195" r="14"/><circle cx="830" cy="195" r="14"/><circle cx="1060" cy="195" r="14"/></g>
+<g font-size="22" font-weight="700" fill="#0b2530"><text x="140" y="118">B.Tech, IT</text><text x="370" y="248">ISRO</text><text x="600" y="118">M.Tech, CSE</text><text x="830" y="248">Intel</text><text x="1060" y="248">E2M Solutions</text></g>
+<g font-size="17" fill="#31515a"><text x="140" y="143">DDU, CPI 8.37</text><text x="140" y="167">2019 - 2023</text><text x="370" y="274">Research Intern</text><text x="370" y="298">Dec 2022 - May 2023</text><text x="600" y="143">SVNIT, CGPA 8.69</text><text x="600" y="167">2024 - 2026</text><text x="830" y="274">Graduate Technical Intern</text><text x="830" y="298">Jun 2025 - May 2026</text><text x="1060" y="274">Jr AI Automation Engineer</text><text x="1060" y="298">Sep 2026 - Nov 2026</text></g>
+<g font-size="16" text-anchor="start" fill="#31515a"><circle cx="48" cy="334" r="7" fill="#0f4c5c"/><text x="62" y="340">Education</text><circle cx="168" cy="334" r="7" fill="#ff6f3c"/><text x="182" y="340">Work</text></g>
+</svg>
