@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" font-family="Segoe UI,Helvetica,Arial,sans-serif">
-<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0b2530"/><stop offset="1" stop-color="#0f4c5c"/></linearGradient></defs>
-<rect width="1200" height="320" rx="18" fill="url(#g)"/>
-<g stroke="#5fb3b3" stroke-opacity=".55" stroke-width="2">
-<path d="M850 160L950 70M850 160L950 160M850 160L950 250M950 70L1050 110M950 70L1050 210M950 160L1050 110M950 160L1050 210M950 250L1050 110M950 250L1050 210M1050 110L1130 160M1050 210L1130 160"/></g>
-<g fill="#5fb3b3"><circle cx="950" cy="70" r="13"/><circle cx="950" cy="160" r="13"/><circle cx="950" cy="250" r="13"/><circle cx="1050" cy="110" r="13"/><circle cx="1050" cy="210" r="13"/></g>
-<circle cx="1130" cy="160" r="19" fill="#ff8a5b"/>
-<rect x="790" y="120" width="62" height="80" rx="6" fill="#f4f1ea"/><path d="M802 140h38M802 154h38M802 168h38M802 182h22" stroke="#0f4c5c" stroke-width="4"/>
-<text x="60" y="130" font-size="64" font-weight="700" fill="#fff">Jenish Patel</text>
-<text x="62" y="180" font-size="29" fill="#ffb08f">AI/ML Engineer</text>
-<text x="62" y="222" font-size="23" fill="#d5e8e8">RAG systems, multi-agent LLM apps and machine learning</text>
-<text x="62" y="262" font-size="20" fill="#9cc7c9">M.Tech CSE, SVNIT  |  Intel  |  ISRO  |  E2M Solutions</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0b2530"/><stop offset="1" stop-color="#0f4c5c"><animate attributeName="stop-color" values="#0f4c5c;#1b6b6f;#0f4c5c" dur="8s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<style>.r{opacity:0;animation:r 9s infinite}.r1{opacity:1}.r2{animation-delay:3s}.r3{animation-delay:6s}@keyframes r{0%{opacity:0;transform:translateY(14px)}5%,30%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-14px)}}@media(prefers-reduced-motion:reduce){.r{animation:none}}</style>
+<rect width="1200" height="340" rx="18" fill="url(#g)"/>
+<g stroke="#5fb3b3" stroke-opacity=".5" stroke-width="2"><path d="M850 170L950 75M850 170H950M850 170L950 265M950 75L1050 120M950 75L1050 220M950 170L1050 120M950 170L1050 220M950 265L1050 120M950 265L1050 220M1050 120L1130 170M1050 220L1130 170"/></g>
+<g fill="#5fb3b3"><circle cx="950" cy="75" r="13"/><circle cx="950" cy="170" r="13"/><circle cx="950" cy="265" r="13"/><circle cx="1050" cy="120" r="13"/><circle cx="1050" cy="220" r="13"/></g>
+<g fill="#ffd9a0"><circle r="6"><animateMotion dur="2.4s" repeatCount="indefinite" path="M850 170L950 75L1050 120L1130 170"/></circle><circle r="6"><animateMotion dur="2.4s" begin="-.8s" repeatCount="indefinite" path="M850 170H950L1050 220L1130 170"/></circle><circle r="6"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite" path="M850 170L950 265L1050 220L1130 170"/></circle></g>
+<circle cx="1130" cy="170" r="20" fill="none" stroke="#ff8a5b" stroke-width="3"><animate attributeName="r" values="20;42" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="1130" cy="170" r="19" fill="#ff8a5b"/>
+<rect x="788" y="128" width="64" height="84" rx="6" fill="#f4f1ea"/><path d="M801 149h38M801 164h38M801 179h38M801 194h22" stroke="#0f4c5c" stroke-width="4"/>
+<text x="60" y="120" font-size="68" font-weight="700" fill="#fff">Jenish Patel</text>
+<g font-size="33" font-weight="600" fill="#ffb08f"><text x="62" y="176" class="r r1">AI/ML Engineer</text><text x="62" y="176" class="r r2">Generative AI Developer</text><text x="62" y="176" class="r r3">RAG and AI Agents Builder</text></g>
+<text x="62" y="222" font-size="23" fill="#d5e8e8">I turn documents and data into working AI products</text>
+<g font-size="19" font-weight="600" fill="#fff" text-anchor="middle"><g fill="#fff" fill-opacity=".14"><rect x="60" y="250" width="100" height="42" rx="21"/><rect x="172" y="250" width="100" height="42" rx="21"/><rect x="284" y="250" width="170" height="42" rx="21"/><rect x="466" y="250" width="190" height="42" rx="21"/></g><text x="110" y="278">Intel</text><text x="222" y="278">ISRO</text><text x="369" y="278">E2M Solutions</text><text x="561" y="278">M.Tech, SVNIT</text></g>
 </svg>
