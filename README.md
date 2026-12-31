@@ -7,6 +7,8 @@
 [![DocMind live demo](https://img.shields.io/badge/DocMind-Live_Demo-0f4c5c?style=for-the-badge)](https://docmind-3hi.pages.dev)
 [![FinAgent live demo](https://img.shields.io/badge/FinAgent-Live_Demo-e8683a?style=for-the-badge)](https://fin-agent-ai-multi-agent-financial.vercel.app)
 
+<img src="./assets/impact.svg" alt="Impact: 15+ teams used my APIs at Intel, about 20 hours of reporting saved per week, about 30% less manual tracking at ISRO, Intel Quarterly Recognition Award" width="100%">
+
 </div>
 
 ## About me
